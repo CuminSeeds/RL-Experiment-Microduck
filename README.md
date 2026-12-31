@@ -1,6 +1,6 @@
 # RL-Experiment-Microduck
 
-基于纯 PyTorch 手写强化学习算法完成的 **MicroDuck 15 自由度双足机器人** 运动与姿态控制实验代码库。物理仿真模型与地形环境复用开源项目 [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)（`mjlab` + `MuJoCo Warp`），未调用其现成 RL 算法库（如 `rsl_rl`），所有强化学习算法、观测归一化、缓冲池、评测与绘图代码均基于 PyTorch 独立实现。
+基于纯 PyTorch 强化学习算法完成的 **MicroDuck 15 自由度双足机器人** 运动与姿态控制实验代码库。物理仿真模型与地形环境复用开源项目 [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl)（`mjlab` + `MuJoCo Warp`），未调用其现成 RL 算法库（如 `rsl_rl`），所有强化学习算法、观测归一化、缓冲池、评测与绘图代码均基于 PyTorch 独立实现。
 
 ![MicroDuck 仿真外观](results/figures_planA/fig0_microduck_intro.png)
 
