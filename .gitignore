@@ -1,0 +1,46 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.cache/
+.py312/
+
+# Third-party simulation environment (install separately per README)
+vendor/
+
+# Local personal reports, drafts, and scratch references
+report/
+_ref/
+DESIGN_PLAN.md
+
+# Local server/report-build helper scripts
+scripts/setup_a6000_env.sh
+scripts/setup_microduck_env.sh
+scripts/launch_daemon.sh
+scripts/check_status.sh
+scripts/build_docx.py
+scripts/plot_figures.py
+scripts/render_code_snips.py
+scripts/render_code_snips_planA.py
+
+# Heavy checkpoints, raw logs, videos, and redundant intermediates
+*.pt
+*.pth
+*.onnx
+*.npz
+*.mp4
+*.gif
+*.jsonl
+*.log
+*.flag
+results/logs/
+results/md_*/
+results/debug_*/
+results/pilots/
+results/probe/
+results/figures/
+results/code_snips/
+results/code_snips_planA/
+results/offline_flat_500k_meta.json
